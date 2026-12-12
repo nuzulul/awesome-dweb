@@ -1,0 +1,8 @@
+title: Awesome dWeb
+description: Awesome ipfs:// and ipns:// dweb
+google_analytics: 
+show_downloads: false
+theme: jekyll-theme-slate
+
+gems:
+  - jekyll-mentions
