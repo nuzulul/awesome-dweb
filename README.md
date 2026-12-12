@@ -17,17 +17,29 @@ Awesome ipfs:// and ipns:// dweb
 
 ## Protocols
 
-- IPFS
+- IPFS Docs
 
 	- [ipns://docs.ipfs.tech/](ipns://docs.ipfs.tech/)
 	
 	- [ipfs://bafybeier6ud42ptljtfaxrdlknktw54b7ohfpg5h33mosxpxjndxs7xzvm/](ipfs://bafybeier6ud42ptljtfaxrdlknktw54b7ohfpg5h33mosxpxjndxs7xzvm/)
 	
-- IPNS
+- IPFS Standards
 
-	- [ipns://docs.ipfs.tech/concepts/ipns/](ipns://docs.ipfs.tech/concepts/ipns/)
+	- [ipns://specs.ipfs.tech/](ipns://specs.ipfs.tech/)
 
-	- [ipfs://bafybeier6ud42ptljtfaxrdlknktw54b7ohfpg5h33mosxpxjndxs7xzvm/concepts/ipns/](ipfs://bafybeier6ud42ptljtfaxrdlknktw54b7ohfpg5h33mosxpxjndxs7xzvm/concepts/ipns/)
+	- [ipfs://bafybeieqikrxw6kjbu2aojxr5ypfzb4gk75pkvrfzef6yiv6jucec427e4/](ipfs://bafybeieqikrxw6kjbu2aojxr5ypfzb4gk75pkvrfzef6yiv6jucec427e4/)
+	
+- IPFS URI (ipfs://)
+
+	- [ipns://specs.ipfs.tech/ipfs-uri/](ipns://specs.ipfs.tech/ipfs-uri/)
+	
+	- [ipfs://bafybeieqikrxw6kjbu2aojxr5ypfzb4gk75pkvrfzef6yiv6jucec427e4/ipfs-uri/](ipfs://bafybeieqikrxw6kjbu2aojxr5ypfzb4gk75pkvrfzef6yiv6jucec427e4/ipfs-uri/)
+	
+- IPNS URI (ipns://)
+
+	- [ipns://specs.ipfs.tech/ipns-uri/](ipns://specs.ipfs.tech/ipns-uri/)
+	
+	- [ipfs://bafybeieqikrxw6kjbu2aojxr5ypfzb4gk75pkvrfzef6yiv6jucec427e4/ipns-uri/](ipfs://bafybeieqikrxw6kjbu2aojxr5ypfzb4gk75pkvrfzef6yiv6jucec427e4/ipns-uri/)
 
 - DNSLink
 
@@ -66,6 +78,12 @@ Awesome ipfs:// and ipns:// dweb
 	- [ipfs://bafybeiaysi4s6lnjev27ln5icwm6tueaw2vdykrtjkwiphwekaywqhcjze/](ipfs://bafybeiaysi4s6lnjev27ln5icwm6tueaw2vdykrtjkwiphwekaywqhcjze/)
 	
 ## Blog
+
+- IPFS Blog
+
+	- [ipns://blog.ipfs.tech/](ipns://blog.ipfs.tech/)
+	
+	- [ipfs://bafybeiax534e4iflq2b3gma2vmjgzc6o4vizpniqwb43zw5jgsrjxqild4/](ipfs://bafybeiax534e4iflq2b3gma2vmjgzc6o4vizpniqwb43zw5jgsrjxqild4/)
 
 - Vitalik Buterin's website
 
