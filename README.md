@@ -51,7 +51,7 @@ Awesome ipfs:// and ipns:// dweb
 	
 	- [ipns://k51qzi5uqu5di6zs1m7qm90pqh0nhz98hvx3a821fnq4fu37prrxstc2fp9vss/](ipns://k51qzi5uqu5di6zs1m7qm90pqh0nhz98hvx3a821fnq4fu37prrxstc2fp9vss/)
 	
-	- [ipfs://bafybeif55yzxtpw66m3mi2rffjsazl75sxejv4vxfwjvx7gi3swln3flvu/](/ipfs/bafybeif55yzxtpw66m3mi2rffjsazl75sxejv4vxfwjvx7gi3swln3flvu/)
+	- [ipfs://bafybeif55yzxtpw66m3mi2rffjsazl75sxejv4vxfwjvx7gi3swln3flvu/](ipfs://bafybeif55yzxtpw66m3mi2rffjsazl75sxejv4vxfwjvx7gi3swln3flvu/)
 	
 ## Wikipedia
 
