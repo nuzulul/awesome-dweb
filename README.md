@@ -3,9 +3,11 @@ Awesome ipfs:// and ipns:// dweb
 
 ## Contents
 
-- [Protocols](#protocols)
+- [Protocol](#protocol)
 
-- [Browsers](#browsers)
+- [Browser](#browser)
+
+- [Library](#library)
 
 - [Wikipedia](#wikipedia)
 
@@ -15,7 +17,11 @@ Awesome ipfs:// and ipns:// dweb
 
 - [Service](#service)
 
-## Protocols
+- [Book](#book)
+
+- [Miscellaneous](#miscellaneous)
+
+## Protocol
 
 - IPFS Docs
 
@@ -46,6 +52,18 @@ Awesome ipfs:// and ipns:// dweb
 	- [ipns://dnslink.dev/](ipns://dnslink.dev/)
 	
 	- [ipfs://bafybeiberqn7oisczeniv27afuqlcuk43gcn773p2gyzrpkunj62cm2jgm/](ipfs://bafybeiberqn7oisczeniv27afuqlcuk43gcn773p2gyzrpkunj62cm2jgm/)
+	
+- IPFS Blog
+
+	- [ipns://blog.ipfs.tech/](ipns://blog.ipfs.tech/)
+	
+	- [ipfs://bafybeiax534e4iflq2b3gma2vmjgzc6o4vizpniqwb43zw5jgsrjxqild4/](ipfs://bafybeiax534e4iflq2b3gma2vmjgzc6o4vizpniqwb43zw5jgsrjxqild4/)
+
+- IPFS Distributions
+
+	- [ipns://dist.ipfs.tech/](ipns://dist.ipfs.tech/)
+	
+	- [ipfs://bafybeigq57yutnhpvycfifxgrdziygcxvmwmzmlrm2dcpdmemidirzhnta/](ipfs://bafybeigq57yutnhpvycfifxgrdziygcxvmwmzmlrm2dcpdmemidirzhnta/)
 
 ## Browsers
 
@@ -65,6 +83,14 @@ Awesome ipfs:// and ipns:// dweb
 	
 	- [ipfs://bafybeif55yzxtpw66m3mi2rffjsazl75sxejv4vxfwjvx7gi3swln3flvu/](ipfs://bafybeif55yzxtpw66m3mi2rffjsazl75sxejv4vxfwjvx7gi3swln3flvu/)
 	
+## Library
+
+- Helia
+
+	- [ipns://helia.io/](ipns://helia.io/)
+	
+	- [ipfs://bafybeicoziskxowdp2alnswsygegubjizw2tc4g54ujqjpbwwele5blhpu/](ipfs://bafybeicoziskxowdp2alnswsygegubjizw2tc4g54ujqjpbwwele5blhpu/)
+	
 ## Wikipedia
 
 - Distributed Wikipedia
@@ -78,12 +104,6 @@ Awesome ipfs:// and ipns:// dweb
 	- [ipfs://bafybeiaysi4s6lnjev27ln5icwm6tueaw2vdykrtjkwiphwekaywqhcjze/](ipfs://bafybeiaysi4s6lnjev27ln5icwm6tueaw2vdykrtjkwiphwekaywqhcjze/)
 	
 ## Blog
-
-- IPFS Blog
-
-	- [ipns://blog.ipfs.tech/](ipns://blog.ipfs.tech/)
-	
-	- [ipfs://bafybeiax534e4iflq2b3gma2vmjgzc6o4vizpniqwb43zw5jgsrjxqild4/](ipfs://bafybeiax534e4iflq2b3gma2vmjgzc6o4vizpniqwb43zw5jgsrjxqild4/)
 
 - Vitalik Buterin's website
 
@@ -108,4 +128,48 @@ Awesome ipfs:// and ipns:// dweb
 	- [ipns://simplepage.eth/](ipns://simplepage.eth/)
 	
 	- [ipfs://bafybeih35kufar7qoh437usra2fhtqbhroczngcjlvf77tznbcjkzkuba4/](ipfs://bafybeih35kufar7qoh437usra2fhtqbhroczngcjlvf77tznbcjkzkuba4/)
+	
+## Book
+
+- IT Books
+
+	- [ipfs://bafybeiajtectrxq7lss4ykz3pdly56iucpdrhmcyf2bjlctaskskzofrym/](ipfs://bafybeiajtectrxq7lss4ykz3pdly56iucpdrhmcyf2bjlctaskskzofrym/)
+	
+- An Agorist Primer
+
+	- [ipfs://bafybeibu6tn3boerd2clopkpq6kbiysbiza634tkraq27id6uewm6cdw44/](ipfs://bafybeibu6tn3boerd2clopkpq6kbiysbiza634tkraq27id6uewm6cdw44/)
+	
+## Game
+
+- MirrorKnight
+
+	- [ipfs://bafybeigrorla6q3xgf53o47dbv2uv6ht6aee6l6vpi7gxoqpmhkvfxyncq/](ipfs://bafybeigrorla6q3xgf53o47dbv2uv6ht6aee6l6vpi7gxoqpmhkvfxyncq/)
+	
+## Miscellaneous
+
+- Project Apollo Archives
+
+	- [ipfs://bafybeiccfclkdtucu6y4yc5cpr6y3yuinr67svmii46v5cfcrkp47ihehy/](ipfs://bafybeiccfclkdtucu6y4yc5cpr6y3yuinr67svmii46v5cfcrkp47ihehy/)
+	
+- XKCD Archives
+
+	- [ipfs://bafybeihfg3d7rdltd43u3tfvncx7n5loqofbsobojcadtmokrljfthuc7y/](ipfs://bafybeihfg3d7rdltd43u3tfvncx7n5loqofbsobojcadtmokrljfthuc7y/)
+
+- Old Internet Files
+
+	- [ipfs://bafybeigsep2mscdilh7nbrljkhjb36my27rfkihazxxsaw6hahxfzth5am/](ipfs://bafybeigsep2mscdilh7nbrljkhjb36my27rfkihazxxsaw6hahxfzth5am/)
+	
+- THE DEVLANEU
+
+	- [ipns://fromthemachine.org/](ipns://fromthemachine.org/)
+	
+	- [ipfs://bafybeidpq3cmso7h7wpz4i6fwbwhupx3hr542tdgevwn3alivjmbswxkcq](ipfs://bafybeidpq3cmso7h7wpz4i6fwbwhupx3hr542tdgevwn3alivjmbswxkcq)
+	
+- Amiibo Set
+
+	- [ipfs://bafybeigdj5smttshsvnwgnhsagnw6se3vxnvr5e2ixn2iivhnsnv2v632u/](ipfs://bafybeigdj5smttshsvnwgnhsagnw6se3vxnvr5e2ixn2iivhnsnv2v632u/)
+	
+- Nathan's Toasty Technology page
+
+	- [ipfs://bafybeib7lyimozj46dotjpzapp33wkig5g4zdcusljwaslwuv3djm2lzsy/](ipfs://bafybeib7lyimozj46dotjpzapp33wkig5g4zdcusljwaslwuv3djm2lzsy/)
 	
