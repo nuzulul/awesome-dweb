@@ -197,6 +197,12 @@ Awesome ipfs:// and ipns:// dweb
 	
 	- [ipfs://bafybeigivom43i6akd2spqk5d7jim2gowvzf3cx3soejkfepborl3ln65u/](ipfs://bafybeigivom43i6akd2spqk5d7jim2gowvzf3cx3soejkfepborl3ln65u/)
 	
+- Hector Morel
+
+	- [ipns://ensgiant.eth/](ipns://ensgiant.eth/)
+	
+	- [ipfs://bafybeifkwc64kro4i6se5u4b3iwjppcnpqio3vg75lokkiz547syzb3cae/](ipfs://bafybeifkwc64kro4i6se5u4b3iwjppcnpqio3vg75lokkiz547syzb3cae/)
+	
 - DOLAGASAPE
 
 	- [ipns://dolagasape.sutty.nl/](ipns://dolagasape.sutty.nl/)
@@ -221,6 +227,12 @@ Awesome ipfs:// and ipns:// dweb
 	
 	- [ipfs://bafybeiefz5nytu6trklbbdcfxgaqnqng6vss6eaaotihcpcudkxwrs3tx4/](ipfs://bafybeiefz5nytu6trklbbdcfxgaqnqng6vss6eaaotihcpcudkxwrs3tx4/)
 	
+- Ghislain “Roots” Racine
+
+	- [ipns://roots.ubnet.eth/](ipns://roots.ubnet.eth/)
+	
+	- [ipfs://bafybeigejd7udhrgsibhko733gvxfu2zgdshertzkhli57o2kjrkbrpyum/](ipfs://bafybeigejd7udhrgsibhko733gvxfu2zgdshertzkhli57o2kjrkbrpyum/)
+	
 ## Software
 
 - Planetable
@@ -238,6 +250,14 @@ Awesome ipfs:// and ipns:// dweb
 	- [ipns://simplepage.eth/](ipns://simplepage.eth/)
 	
 	- [ipfs://bafybeih35kufar7qoh437usra2fhtqbhroczngcjlvf77tznbcjkzkuba4/](ipfs://bafybeih35kufar7qoh437usra2fhtqbhroczngcjlvf77tznbcjkzkuba4/)
+	
+- Unblocked Network
+
+	- [ipns://ubnet.eth/](ipns://ubnet.eth/)
+	
+	- [ipfs://bafybeig5ekk7ia7dfimdw7xf5cvzfhrqdj3zqosyor42cmth77nm4xl6om/](ipfs://bafybeig5ekk7ia7dfimdw7xf5cvzfhrqdj3zqosyor42cmth77nm4xl6om/)
+	
+	- [ipns://domains.ubnet.eth/](ipns://domains.ubnet.eth/)
 	
 - Sutty
 
