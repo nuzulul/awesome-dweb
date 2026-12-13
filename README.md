@@ -7,7 +7,7 @@ Awesome ipfs:// and ipns:// dweb
 
 - [Browser](#browser)
 
-- [Library](#library)
+- [P2P](#p2p)
 
 - [Wikipedia](#wikipedia)
 
@@ -18,6 +18,10 @@ Awesome ipfs:// and ipns:// dweb
 - [Service](#service)
 
 - [Book](#book)
+
+- [Game](#game)
+
+- [Action](#action)
 
 - [Miscellaneous](#miscellaneous)
 
@@ -83,13 +87,19 @@ Awesome ipfs:// and ipns:// dweb
 	
 	- [ipfs://bafybeif55yzxtpw66m3mi2rffjsazl75sxejv4vxfwjvx7gi3swln3flvu/](ipfs://bafybeif55yzxtpw66m3mi2rffjsazl75sxejv4vxfwjvx7gi3swln3flvu/)
 	
-## Library
+## P2P
 
 - Helia
 
 	- [ipns://helia.io/](ipns://helia.io/)
 	
 	- [ipfs://bafybeicoziskxowdp2alnswsygegubjizw2tc4g54ujqjpbwwele5blhpu/](ipfs://bafybeicoziskxowdp2alnswsygegubjizw2tc4g54ujqjpbwwele5blhpu/)
+	
+- P2P Labs
+
+	- [ipns://k51qzi5uqu5dgv3r7roakt7fu9a9zesahzyzaxze1npbxd01ic2p0c9yhyb0dm/](ipns://k51qzi5uqu5dgv3r7roakt7fu9a9zesahzyzaxze1npbxd01ic2p0c9yhyb0dm/)
+	
+	- [ipfs://bafybeiavpt7gnoi6r7djic34wd2xeczyhropcmrtwztav3bumtb7f3ud4u/](ipfs://bafybeiavpt7gnoi6r7djic34wd2xeczyhropcmrtwztav3bumtb7f3ud4u/)
 	
 ## Wikipedia
 
@@ -111,6 +121,106 @@ Awesome ipfs:// and ipns:// dweb
 	
 	- [ipfs://bafybeihjwbshmaedjd2uqbcslpmpxfuebqzmbn2zye77d4k3qa6cf7v2km/](ipfs://bafybeihjwbshmaedjd2uqbcslpmpxfuebqzmbn2zye77d4k3qa6cf7v2km/)
 	
+- Mauve's Blog
+
+	- [ipns://blog.mauve.moe/](ipns://blog.mauve.moe/)
+	
+	- [ipns://k51qzi5uqu5dkatuvwiva3zjsnfb274oofrhm2atdhgm9cejz04wdrogdotpfg/](ipns://k51qzi5uqu5dkatuvwiva3zjsnfb274oofrhm2atdhgm9cejz04wdrogdotpfg/)
+	
+	- [ipfs://bafybeicd2fnykpjzjnr3g4hvxfhmq6z65rnjz5ysyhv522qztbe2gdfviu/](ipfs://bafybeicd2fnykpjzjnr3g4hvxfhmq6z65rnjz5ysyhv522qztbe2gdfviu/)
+	
+- Claire’s Blog
+
+	- [ipns://k51qzi5uqu5dhf34mpetm9pojtakybfs5z85q0x3hpg4j19dzlv8qdipivb6af/](ipns://k51qzi5uqu5dhf34mpetm9pojtakybfs5z85q0x3hpg4j19dzlv8qdipivb6af/)
+	
+	- [ipfs://bafybeiaksv4cdekkz26nwo2lh3ifbv3kdrg6lcaiytafaqo5sulpsttpwa/](ipfs://bafybeiaksv4cdekkz26nwo2lh3ifbv3kdrg6lcaiytafaqo5sulpsttpwa/)
+	
+- Sobre Kefir
+
+	- [ipns://kefir.red/](ipns://kefir.red/)
+	
+	- [ipns://k51qzi5uqu5dg84q77jc443xndmzwoctwx622oalarmxmbo83s8pkjbig0edyd/](ipns://k51qzi5uqu5dg84q77jc443xndmzwoctwx622oalarmxmbo83s8pkjbig0edyd/)
+	
+	- [ipfs://bafybeibsh7z66asfs4nnqewoqpagyygrapn44swfi7xa7rrnxs3kbzwgn4/](ipfs://bafybeibsh7z66asfs4nnqewoqpagyygrapn44swfi7xa7rrnxs3kbzwgn4/)
+	
+- ManaSiWibi
+
+	- [ipns://k51qzi5uqu5dk0kb6dhkf7y97t5ftdh4y2w11zzg12umu9j3ms52xgqx5w52s8/](ipns://k51qzi5uqu5dk0kb6dhkf7y97t5ftdh4y2w11zzg12umu9j3ms52xgqx5w52s8/)
+	
+	- [ipfs://bafybeibv6xxaf4fjpehfntaaiujykaozyrpv3v6ly7emwapfw6cah3utu4/](ipfs://bafybeibv6xxaf4fjpehfntaaiujykaozyrpv3v6ly7emwapfw6cah3utu4/)
+	
+- Hi I’m Myles
+
+	- [ipns://mylesb.ca/](ipns://mylesb.ca/)
+	
+	- [ipns://k51qzi5uqu5dlxfhxtto6d33bnihs1guffo3yyz4z9ebopanqbhykesu4d9f2f/](ipns://k51qzi5uqu5dlxfhxtto6d33bnihs1guffo3yyz4z9ebopanqbhykesu4d9f2f/)
+	
+	- [ipfs://bafybeiblh5wwpcftznaweklnmpkyjnfddqn72poowwnisfgsanqppqmpte/](ipfs://bafybeiblh5wwpcftznaweklnmpkyjnfddqn72poowwnisfgsanqppqmpte/)
+	
+- Scott Evans
+
+	- [ipns://scott.ee/](ipns://scott.ee/)
+	
+	- [ipns://k51qzi5uqu5dgxvaltmc9kju4k60f4axj69gj6lz2y88r6cfvpxzdz1bbn0zyc/](ipns://k51qzi5uqu5dgxvaltmc9kju4k60f4axj69gj6lz2y88r6cfvpxzdz1bbn0zyc/)
+	
+	- [ipfs://bafybeica4fbbu5cbc2oc2s2aa6srtrhfmajkkftlx6zo57zmi7a2netaqu/](ipfs://bafybeica4fbbu5cbc2oc2s2aa6srtrhfmajkkftlx6zo57zmi7a2netaqu/)
+	
+- Regenerer verden
+
+	- [ipns://k51qzi5uqu5dj6abbcipjpasaacay9kk8td59ul07sbtenouu3py8e4grea8tp/](ipns://k51qzi5uqu5dj6abbcipjpasaacay9kk8td59ul07sbtenouu3py8e4grea8tp/)
+	
+	- [ipfs://bafybeicmtlpuw6gzmlsbcs2bz3iejftojdoruvbpcufwaqxjw5zi36hjje/](ipfs://bafybeicmtlpuw6gzmlsbcs2bz3iejftojdoruvbpcufwaqxjw5zi36hjje/)
+	
+- Sunil Shrestha
+
+	- [ipns://k51qzi5uqu5dgt9mk8byfjq5ws3kwc5pm559jomxyx3zfqkj4sxbcmtmq2bewy/](ipfs://bafybeiagkhucjzc6cmydqjasdlvbgtcp2f4mgbmulk4m3qvpcu4fq6ltde/)
+	
+- Tarasta
+
+	- [ipns://taratsa.id/](ipns://taratsa.id/)
+	
+	- [ipns://k51qzi5uqu5dhplcqcq8vuj9xudknc7eiy0l5nkfpicz2k2xa7lcrj7zbehxux/](ipns://k51qzi5uqu5dhplcqcq8vuj9xudknc7eiy0l5nkfpicz2k2xa7lcrj7zbehxux/)
+	
+	- [ipfs://bafybeifjmhkuuh2jhjz2kcgkow2gsk6gsyjdwpj75o26hopipkq5pwik24/](ipfs://bafybeifjmhkuuh2jhjz2kcgkow2gsk6gsyjdwpj75o26hopipkq5pwik24/)
+	
+- Tommi
+
+	- [ipns://tommi.space/](ipns://tommi.space/)
+	
+	- [ipns://k51qzi5uqu5dh391r2s5svy6b5tydzeugbntw9dpfzejmggup2thmrgcad52v5/](ipns://k51qzi5uqu5dh391r2s5svy6b5tydzeugbntw9dpfzejmggup2thmrgcad52v5/)
+	
+	- [ipfs://bafybeiaruvwlpzysfj6e2nts7ndcvmom7ggaejkxdc3garelcqw4vggncu/](ipfs://bafybeiaruvwlpzysfj6e2nts7ndcvmom7ggaejkxdc3garelcqw4vggncu/)
+	
+- Vincent Charlebois
+
+	- [ipns://k51qzi5uqu5djp4vghepze0ug84eopd48y46m76trttxyhnqbx5xc8a0lzrtn2/](ipns://k51qzi5uqu5djp4vghepze0ug84eopd48y46m76trttxyhnqbx5xc8a0lzrtn2/)
+	
+	- [ipfs://bafybeigivom43i6akd2spqk5d7jim2gowvzf3cx3soejkfepborl3ln65u/](ipfs://bafybeigivom43i6akd2spqk5d7jim2gowvzf3cx3soejkfepborl3ln65u/)
+	
+- DOLAGASAPE
+
+	- [ipns://dolagasape.sutty.nl/](ipns://dolagasape.sutty.nl/)
+	
+	- [ipns://k51qzi5uqu5dmhdt8b5qpbwp22hsdzbgxkw9tj0qqjk3mkkfiykf1pbrozdra2/](ipns://k51qzi5uqu5dmhdt8b5qpbwp22hsdzbgxkw9tj0qqjk3mkkfiykf1pbrozdra2/)
+	
+	- [ipfs://bafybeiaa3escuv75gfi6g2sbseikvdfnuro2qrxhjtl633nb5grv5wvn5u/](ipfs://bafybeiaa3escuv75gfi6g2sbseikvdfnuro2qrxhjtl633nb5grv5wvn5u/)
+	
+- Barrio Marte
+
+	- [ipns://mapasperdidos.sutty.nl/](ipns://mapasperdidos.sutty.nl/)
+	
+	- [ipns://k51qzi5uqu5djhkvzfdx1bocaujilzlz3qw10bkeq34lt8z5to45jhyuf1az4i/](ipns://k51qzi5uqu5djhkvzfdx1bocaujilzlz3qw10bkeq34lt8z5to45jhyuf1az4i/)
+	
+	- [ipfs://bafybeicdub76h73xfo37pbciuceluc4p5i4sptdzopdrygqaufrra6oowe/](ipfs://bafybeicdub76h73xfo37pbciuceluc4p5i4sptdzopdrygqaufrra6oowe/)
+	
+- Nodo dWeb Sudaka
+
+	- [ipns://dweb.sutty.nl/](ipns://dweb.sutty.nl/)
+	
+	- [ipns://k51qzi5uqu5dkdq5yfnubm4womy4eto2j86j1lsfyq7vvdqjj7oi8lpi9a5iqx/](ipns://k51qzi5uqu5dkdq5yfnubm4womy4eto2j86j1lsfyq7vvdqjj7oi8lpi9a5iqx/)
+	
+	- [ipfs://bafybeiefz5nytu6trklbbdcfxgaqnqng6vss6eaaotihcpcudkxwrs3tx4/](ipfs://bafybeiefz5nytu6trklbbdcfxgaqnqng6vss6eaaotihcpcudkxwrs3tx4/)
+	
 ## Software
 
 - Planetable
@@ -129,6 +239,14 @@ Awesome ipfs:// and ipns:// dweb
 	
 	- [ipfs://bafybeih35kufar7qoh437usra2fhtqbhroczngcjlvf77tznbcjkzkuba4/](ipfs://bafybeih35kufar7qoh437usra2fhtqbhroczngcjlvf77tznbcjkzkuba4/)
 	
+- Sutty
+
+	- [ipns://sutty.nl/](ipns://sutty.nl/)
+	
+	- [ipns://k51qzi5uqu5dlg5a12s8v1nnvcyb1ivlduo0d9xxou0vgm0up9uk0rbwnez3gb/](ipns://k51qzi5uqu5dlg5a12s8v1nnvcyb1ivlduo0d9xxou0vgm0up9uk0rbwnez3gb/)
+	
+	- [ipfs://bafybeiaxsz677x275grv75kmnmoep7uytfyuzl7kfwzfkgvb7sasiad45i/](ipfs://bafybeiaxsz677x275grv75kmnmoep7uytfyuzl7kfwzfkgvb7sasiad45i/)
+	
 ## Book
 
 - IT Books
@@ -144,6 +262,32 @@ Awesome ipfs:// and ipns:// dweb
 - MirrorKnight
 
 	- [ipfs://bafybeigrorla6q3xgf53o47dbv2uv6ht6aee6l6vpi7gxoqpmhkvfxyncq/](ipfs://bafybeigrorla6q3xgf53o47dbv2uv6ht6aee6l6vpi7gxoqpmhkvfxyncq/)
+	
+## Action
+
+- Fight for the Future
+
+	- [ipns://k51qzi5uqu5dg94tbrevnv2ej2ijph4fglekxktg4paaw8jckvgvbbxjektzyf/](ipns://k51qzi5uqu5dg94tbrevnv2ej2ijph4fglekxktg4paaw8jckvgvbbxjektzyf/)
+	
+	- [ipfs://bafybeiczfallngzh6vc2q4spq4afqdd7opfoqezwygolrxii5sbyeta5ue/](ipfs://bafybeiczfallngzh6vc2q4spq4afqdd7opfoqezwygolrxii5sbyeta5ue/)
+	
+- Keep Lina Khan
+
+	- [ipns://k51qzi5uqu5dlc88dkuy8np0x5ev99h0be6aqqc1is7zx8t05o7z98y6gtntnv/](ipfs://bafybeicou5rv44dds5qtbrifpqxm7nfdvyavaoe5gf4y7zhmx7tpr2k6hi)
+	
+	- [ipfs://bafybeicou5rv44dds5qtbrifpqxm7nfdvyavaoe5gf4y7zhmx7tpr2k6hi/](ipfs://bafybeicou5rv44dds5qtbrifpqxm7nfdvyavaoe5gf4y7zhmx7tpr2k6hi/)
+	
+- STOP SURVEILLANCE COPAGANDA
+
+	- [ipns://k51qzi5uqu5dhq8ka7qkup1foho925zurwfkhrosjv31d7sbxhrnywxjt4ihqn/](ipns://k51qzi5uqu5dhq8ka7qkup1foho925zurwfkhrosjv31d7sbxhrnywxjt4ihqn/)
+	
+	- [ipfs://bafybeihau7bniny3dzvlji5r3mg4ehpfyas3ehje3xr6llooga6mpp6hf4/](ipfs://bafybeihau7bniny3dzvlji5r3mg4ehpfyas3ehje3xr6llooga6mpp6hf4/)
+	
+- STOP PHARMACIES SHARING YOUR DAT
+
+	- [ipns://k51qzi5uqu5dh8jrdnpydk9770jfdjb7g4scrzqvzwvx6cj5tnjvpsvxbegpku/](ipns://k51qzi5uqu5dh8jrdnpydk9770jfdjb7g4scrzqvzwvx6cj5tnjvpsvxbegpku/)
+	
+	- [ipfs://bafybeifipg5p4wkr4wszqcj3w2rhb5u3wlq76kfugkojhc2ml7ewsyql2i/](ipfs://bafybeifipg5p4wkr4wszqcj3w2rhb5u3wlq76kfugkojhc2ml7ewsyql2i/)
 	
 ## Miscellaneous
 
@@ -172,4 +316,40 @@ Awesome ipfs:// and ipns:// dweb
 - Nathan's Toasty Technology page
 
 	- [ipfs://bafybeib7lyimozj46dotjpzapp33wkig5g4zdcusljwaslwuv3djm2lzsy/](ipfs://bafybeib7lyimozj46dotjpzapp33wkig5g4zdcusljwaslwuv3djm2lzsy/)
+	
+- COMPOSIT
+
+	- [ipns://three.compost.digital/](ipns://three.compost.digital/)
+	
+	- [ipns:/k51qzi5uqu5dgzpniqbu0umi0d33ig2g8vl0tf24zm9vxq3bcqrc9pjnew3ovz/](ipns:/k51qzi5uqu5dgzpniqbu0umi0d33ig2g8vl0tf24zm9vxq3bcqrc9pjnew3ovz/)
+
+	- [ipfs://bafybeihcgduwhf6pib75rc6g6tk3iirzn6i5t4ndqttcdwp6yociul25qu/](ipfs://bafybeihcgduwhf6pib75rc6g6tk3iirzn6i5t4ndqttcdwp6yociul25qu/)
+	
+- DWeb Camp
+
+	- [ipns://dwebcamp.org/](ipns://dwebcamp.org/)
+
+	- [ipns://k51qzi5uqu5dg7zkt065olmqcjauy5jvev2c79frcrdztjqm11x29chs9up8qg/](ipns://k51qzi5uqu5dg7zkt065olmqcjauy5jvev2c79frcrdztjqm11x29chs9up8qg/)
+	
+	- [ipfs://bafybeiagua764eksoldrhv7tjfyt55ev4if5i5twlzwghghfqynrgzmxc4/](ipfs://bafybeiagua764eksoldrhv7tjfyt55ev4if5i5twlzwghghfqynrgzmxc4/)
+	
+- FFDW | Rebuilding the Internet for Good
+
+	- [ipns://k51qzi5uqu5djjmt4sq1qwcfjaewbc6qhohifkl0svcttilweinu6hoaj9qd5u/](ipns://k51qzi5uqu5djjmt4sq1qwcfjaewbc6qhohifkl0svcttilweinu6hoaj9qd5u/)
+	
+	- [ipfs://bafybeif3cokfer7txgsomkopgwnvj4ibwrv3xybvglsm5trd2iecszoxpm/](ipfs://bafybeif3cokfer7txgsomkopgwnvj4ibwrv3xybvglsm5trd2iecszoxpm/)
+	
+- Haven
+
+	- [ipns://haven.day/](ipns://haven.day/)
+
+	- [ipns://k51qzi5uqu5dib3yuomc42t92t68y34t9usazwwl42b7sunblfc0evzwya5hnv/](ipns://k51qzi5uqu5dib3yuomc42t92t68y34t9usazwwl42b7sunblfc0evzwya5hnv/)
+	
+	- [ipfs://bafybeidtkusn7ytj2cl3xfp2hh6gfhgbpyp5rn46coebqjpqnsx6pafvfu/](ipfs://bafybeidtkusn7ytj2cl3xfp2hh6gfhgbpyp5rn46coebqjpqnsx6pafvfu/)
+	
+- Save The Archive
+
+	- [ipns://k51qzi5uqu5dhd5g52ka0vm0b0frewyust5jbk68q4k2s34hjpc7map11fbbdz/](ipns://k51qzi5uqu5dhd5g52ka0vm0b0frewyust5jbk68q4k2s34hjpc7map11fbbdz/)
+	
+	- [ipfs://bafybeignbjipmdyotbfz2oqz7te2b7on2kyupegk4l2novnijzjnsommca/](ipfs://bafybeignbjipmdyotbfz2oqz7te2b7on2kyupegk4l2novnijzjnsommca/)
 	
