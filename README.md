@@ -333,7 +333,7 @@ Awesome ipfs:// and ipns:// dweb
 	
 	- [ipfs://bafybeiagua764eksoldrhv7tjfyt55ev4if5i5twlzwghghfqynrgzmxc4/](ipfs://bafybeiagua764eksoldrhv7tjfyt55ev4if5i5twlzwghghfqynrgzmxc4/)
 	
-- FFDW | Rebuilding the Internet for Good
+- FFDW - Rebuilding the Internet for Good
 
 	- [ipns://k51qzi5uqu5djjmt4sq1qwcfjaewbc6qhohifkl0svcttilweinu6hoaj9qd5u/](ipns://k51qzi5uqu5djjmt4sq1qwcfjaewbc6qhohifkl0svcttilweinu6hoaj9qd5u/)
 	
