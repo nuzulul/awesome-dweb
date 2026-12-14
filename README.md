@@ -95,12 +95,6 @@ Awesome ipfs:// and ipns:// dweb
 	
 	- [ipfs://bafybeicoziskxowdp2alnswsygegubjizw2tc4g54ujqjpbwwele5blhpu/](ipfs://bafybeicoziskxowdp2alnswsygegubjizw2tc4g54ujqjpbwwele5blhpu/)
 	
-- P2P Labs
-
-	- [ipns://k51qzi5uqu5dgv3r7roakt7fu9a9zesahzyzaxze1npbxd01ic2p0c9yhyb0dm/](ipns://k51qzi5uqu5dgv3r7roakt7fu9a9zesahzyzaxze1npbxd01ic2p0c9yhyb0dm/)
-	
-	- [ipfs://bafybeiavpt7gnoi6r7djic34wd2xeczyhropcmrtwztav3bumtb7f3ud4u/](ipfs://bafybeiavpt7gnoi6r7djic34wd2xeczyhropcmrtwztav3bumtb7f3ud4u/)
-	
 ## Wikipedia
 
 - Distributed Wikipedia
@@ -243,6 +237,12 @@ Awesome ipfs:// and ipns:// dweb
 	
 	- [ipfs://bafybeiaq7c7dnu3f5w5vrt5hblowwa5jaefz7tk2e72awx5f3q7gwsjska/](ipfs://bafybeiaq7c7dnu3f5w5vrt5hblowwa5jaefz7tk2e72awx5f3q7gwsjska/)
 	
+- P2P Labs
+
+	- [ipns://k51qzi5uqu5dgv3r7roakt7fu9a9zesahzyzaxze1npbxd01ic2p0c9yhyb0dm/](ipns://k51qzi5uqu5dgv3r7roakt7fu9a9zesahzyzaxze1npbxd01ic2p0c9yhyb0dm/)
+	
+	- [ipfs://bafybeiavpt7gnoi6r7djic34wd2xeczyhropcmrtwztav3bumtb7f3ud4u/](ipfs://bafybeiavpt7gnoi6r7djic34wd2xeczyhropcmrtwztav3bumtb7f3ud4u/)
+	
 ## Service
 
 - Simple Page
@@ -309,6 +309,12 @@ Awesome ipfs:// and ipns:// dweb
 	
 	- [ipfs://bafybeifipg5p4wkr4wszqcj3w2rhb5u3wlq76kfugkojhc2ml7ewsyql2i/](ipfs://bafybeifipg5p4wkr4wszqcj3w2rhb5u3wlq76kfugkojhc2ml7ewsyql2i/)
 	
+- Save The Archive
+
+	- [ipns://k51qzi5uqu5dhd5g52ka0vm0b0frewyust5jbk68q4k2s34hjpc7map11fbbdz/](ipns://k51qzi5uqu5dhd5g52ka0vm0b0frewyust5jbk68q4k2s34hjpc7map11fbbdz/)
+	
+	- [ipfs://bafybeignbjipmdyotbfz2oqz7te2b7on2kyupegk4l2novnijzjnsommca/](ipfs://bafybeignbjipmdyotbfz2oqz7te2b7on2kyupegk4l2novnijzjnsommca/)
+	
 ## Miscellaneous
 
 - Project Apollo Archives
@@ -366,10 +372,4 @@ Awesome ipfs:// and ipns:// dweb
 	- [ipns://k51qzi5uqu5dib3yuomc42t92t68y34t9usazwwl42b7sunblfc0evzwya5hnv/](ipns://k51qzi5uqu5dib3yuomc42t92t68y34t9usazwwl42b7sunblfc0evzwya5hnv/)
 	
 	- [ipfs://bafybeidtkusn7ytj2cl3xfp2hh6gfhgbpyp5rn46coebqjpqnsx6pafvfu/](ipfs://bafybeidtkusn7ytj2cl3xfp2hh6gfhgbpyp5rn46coebqjpqnsx6pafvfu/)
-	
-- Save The Archive
-
-	- [ipns://k51qzi5uqu5dhd5g52ka0vm0b0frewyust5jbk68q4k2s34hjpc7map11fbbdz/](ipns://k51qzi5uqu5dhd5g52ka0vm0b0frewyust5jbk68q4k2s34hjpc7map11fbbdz/)
-	
-	- [ipfs://bafybeignbjipmdyotbfz2oqz7te2b7on2kyupegk4l2novnijzjnsommca/](ipfs://bafybeignbjipmdyotbfz2oqz7te2b7on2kyupegk4l2novnijzjnsommca/)
 	
