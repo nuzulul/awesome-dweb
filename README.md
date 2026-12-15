@@ -23,7 +23,11 @@ Awesome ipfs:// and ipns:// dweb
 
 - [Action](#action)
 
+- [Community](#community)
+
 - [Miscellaneous](#miscellaneous)
+
+- [NDS](#nds)
 
 ## Protocol
 
@@ -68,6 +72,12 @@ Awesome ipfs:// and ipns:// dweb
 	- [ipns://dist.ipfs.tech/](ipns://dist.ipfs.tech/)
 	
 	- [ipfs://bafybeigq57yutnhpvycfifxgrdziygcxvmwmzmlrm2dcpdmemidirzhnta/](ipfs://bafybeigq57yutnhpvycfifxgrdziygcxvmwmzmlrm2dcpdmemidirzhnta/)
+	
+- NDS - Nostr Domain System
+
+	- [ipns://npub1ezxrxrulf983pxv0s2rg43hmnkq2f8u2jws335u8zhyqfd0x7llqu8c9he.nostr](ipns://npub1ezxrxrulf983pxv0s2rg43hmnkq2f8u2jws335u8zhyqfd0x7llqu8c9he.nostr)
+	
+	- [ipfs://bafybeiaatfd5mzzvde5hz5cpyz64l66qdorui756kpwxsvafujuqsuiae4/](ipfs://bafybeiaatfd5mzzvde5hz5cpyz64l66qdorui756kpwxsvafujuqsuiae4/)
 
 ## Browsers
 
@@ -89,7 +99,7 @@ Awesome ipfs:// and ipns:// dweb
 	
 ## P2P
 
-- Helia
+- Helia - IPFS implementation in JavaScript
 
 	- [ipns://helia.io/](ipns://helia.io/)
 	
@@ -229,7 +239,7 @@ Awesome ipfs:// and ipns:// dweb
 	
 ## Software
 
-- Planetable
+- Planetable - Host dweb from your MAC
 
 	- [ipns://planetable.eth/](ipns://planetable.eth/)
 	
@@ -245,13 +255,13 @@ Awesome ipfs:// and ipns:// dweb
 	
 ## Service
 
-- Simple Page
+- Simple Page - Publish a website that no one can take down
 
 	- [ipns://simplepage.eth/](ipns://simplepage.eth/)
 	
 	- [ipfs://bafybeih35kufar7qoh437usra2fhtqbhroczngcjlvf77tznbcjkzkuba4/](ipfs://bafybeih35kufar7qoh437usra2fhtqbhroczngcjlvf77tznbcjkzkuba4/)
 	
-- Unblocked Network
+- Unblocked Network - Register UBNET.ETH subdomain
 
 	- [ipns://ubnet.eth/](ipns://ubnet.eth/)
 	
@@ -259,7 +269,7 @@ Awesome ipfs:// and ipns:// dweb
 	
 	- [ipns://domains.ubnet.eth/](ipns://domains.ubnet.eth/)
 	
-- Sutty
+- Sutty - Sutty creates secure, fast, and visible sites
 
 	- [ipns://sutty.nl/](ipns://sutty.nl/)
 	
@@ -314,6 +324,14 @@ Awesome ipfs:// and ipns:// dweb
 	- [ipns://k51qzi5uqu5dhd5g52ka0vm0b0frewyust5jbk68q4k2s34hjpc7map11fbbdz/](ipns://k51qzi5uqu5dhd5g52ka0vm0b0frewyust5jbk68q4k2s34hjpc7map11fbbdz/)
 	
 	- [ipfs://bafybeignbjipmdyotbfz2oqz7te2b7on2kyupegk4l2novnijzjnsommca/](ipfs://bafybeignbjipmdyotbfz2oqz7te2b7on2kyupegk4l2novnijzjnsommca/)
+	
+## Community
+
+- Anonymity Networks Community
+
+	- [ipns://anoni.net/en/](ipns://anoni.net/en/)
+	
+	- [ipns://k51qzi5uqu5dlfm2jj0f70ex3r3babmwy8qh071inwknttr7wqa3uhdwvlmrmw/en/](ipns://k51qzi5uqu5dlfm2jj0f70ex3r3babmwy8qh071inwknttr7wqa3uhdwvlmrmw/en/)
 	
 ## Miscellaneous
 
@@ -373,3 +391,10 @@ Awesome ipfs:// and ipns:// dweb
 	
 	- [ipfs://bafybeidtkusn7ytj2cl3xfp2hh6gfhgbpyp5rn46coebqjpqnsx6pafvfu/](ipfs://bafybeidtkusn7ytj2cl3xfp2hh6gfhgbpyp5rn46coebqjpqnsx6pafvfu/)
 	
+## NDS
+
+- Hello world NDS - Nostr Domain System
+
+	- [ipns://npub1ezxrxrulf983pxv0s2rg43hmnkq2f8u2jws335u8zhyqfd0x7llqu8c9he.nostr](ipns://npub1ezxrxrulf983pxv0s2rg43hmnkq2f8u2jws335u8zhyqfd0x7llqu8c9he.nostr)
+	
+	- [ipfs://bafybeiaatfd5mzzvde5hz5cpyz64l66qdorui756kpwxsvafujuqsuiae4/](ipfs://bafybeiaatfd5mzzvde5hz5cpyz64l66qdorui756kpwxsvafujuqsuiae4/)
