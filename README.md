@@ -277,6 +277,12 @@ Awesome ipfs:// and ipns:// dweb
 	
 	- [ipfs://bafybeiaxsz677x275grv75kmnmoep7uytfyuzl7kfwzfkgvb7sasiad45i/](ipfs://bafybeiaxsz677x275grv75kmnmoep7uytfyuzl7kfwzfkgvb7sasiad45i/)
 	
+- Webhash
+
+	- [ipns://webhash.eth/](ipns://webhash.eth/)
+	
+	- [ipfs://bafybeihpp42mftlkagtvxkcf6aiahfqkx5e2zmonzl4o44huatpbep2itu/](ipfs://bafybeihpp42mftlkagtvxkcf6aiahfqkx5e2zmonzl4o44huatpbep2itu/)
+	
 ## Book
 
 - IT Books
@@ -332,6 +338,12 @@ Awesome ipfs:// and ipns:// dweb
 	- [ipns://anoni.net/en/](ipns://anoni.net/en/)
 	
 	- [ipns://k51qzi5uqu5dlfm2jj0f70ex3r3babmwy8qh071inwknttr7wqa3uhdwvlmrmw/en/](ipns://k51qzi5uqu5dlfm2jj0f70ex3r3babmwy8qh071inwknttr7wqa3uhdwvlmrmw/en/)
+	
+- Seedit
+
+	- [ipns://seedit.eth/](ipns://seedit.eth/)
+	
+	- [bipfs://afybeih22q3mjqjpcsxzbixbjdp5fejmfzmmsrneg7gfqqxlq4v637xo3a/](ipfs://bafybeih22q3mjqjpcsxzbixbjdp5fejmfzmmsrneg7gfqqxlq4v637xo3a/)
 	
 ## Miscellaneous
 
@@ -390,6 +402,24 @@ Awesome ipfs:// and ipns:// dweb
 	- [ipns://k51qzi5uqu5dib3yuomc42t92t68y34t9usazwwl42b7sunblfc0evzwya5hnv/](ipns://k51qzi5uqu5dib3yuomc42t92t68y34t9usazwwl42b7sunblfc0evzwya5hnv/)
 	
 	- [ipfs://bafybeidtkusn7ytj2cl3xfp2hh6gfhgbpyp5rn46coebqjpqnsx6pafvfu/](ipfs://bafybeidtkusn7ytj2cl3xfp2hh6gfhgbpyp5rn46coebqjpqnsx6pafvfu/)
+	
+- Dapp Rank
+
+	- [ipns://dapprank.eth/](ipns://dapprank.eth/)
+	
+	- [ipfs://bafybeicjwmvde4qnqkhewrxfabryushxwzfgy5uy4a2ur36cvopfw7rl2m/](ipfs://bafybeicjwmvde4qnqkhewrxfabryushxwzfgy5uy4a2ur36cvopfw7rl2m/)
+	
+- The Mesh
+
+	- [ipns://the-mesh.eth/](ipns://the-mesh.eth/)
+	
+	- [ipfs://bafkreic6itw62av4i7gxhrh6fsfyy2kmdwzzbtmwjmn436txp3mn5zf6jy/](ipfs://bafkreic6itw62av4i7gxhrh6fsfyy2kmdwzzbtmwjmn436txp3mn5zf6jy/)
+	
+- Inka Hacker
+
+	- [ipns://inkahacker.eth/](ipns://inkahacker.eth/)
+	
+	- [ipfs://bafybeidzludw25cnppvatp46yx6xc42hxqhw2vffhc7bj2wssvo65hhnuq/](ipfs://bafybeidzludw25cnppvatp46yx6xc42hxqhw2vffhc7bj2wssvo65hhnuq/)
 	
 ## NDS
 
