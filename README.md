@@ -21,11 +21,13 @@ Awesome ipfs:// and ipns:// dweb
 
 - [Game](#game)
 
-- [Action](#action)
-
 - [Community](#community)
 
+- [Tools](#tools)
+
 - [Miscellaneous](#miscellaneous)
+
+- [Action](#action)
 
 - [NDS](#nds)
 
@@ -237,6 +239,12 @@ Awesome ipfs:// and ipns:// dweb
 	
 	- [ipfs://bafybeigejd7udhrgsibhko733gvxfu2zgdshertzkhli57o2kjrkbrpyum/](ipfs://bafybeigejd7udhrgsibhko733gvxfu2zgdshertzkhli57o2kjrkbrpyum/)
 	
+- Joel Thorstensson
+
+	- [ipns://jthor.eth/](ipns://jthor.eth/)
+	
+	- [ipfs://bafybeiejro4gch3cdx5doacujrrngknebutcaf52m3gtlzx3kq3j332yua/](ipfs://bafybeiejro4gch3cdx5doacujrrngknebutcaf52m3gtlzx3kq3j332yua/)
+	
 ## Software
 
 - Planetable - Host dweb from your MAC
@@ -283,6 +291,19 @@ Awesome ipfs:// and ipns:// dweb
 	
 	- [ipfs://bafybeihpp42mftlkagtvxkcf6aiahfqkx5e2zmonzl4o44huatpbep2itu/](ipfs://bafybeihpp42mftlkagtvxkcf6aiahfqkx5e2zmonzl4o44huatpbep2itu/)
 	
+- reality.eth 
+
+	- [ipns://reality.eth/](ipns://reality.eth/)
+	
+	- [ipfs://bafybeibin7y4m23rnowcl2v7vww76wivxjtpot2qjffbpj4lqy7rohw5my/](ipfs://bafybeibin7y4m23rnowcl2v7vww76wivxjtpot2qjffbpj4lqy7rohw5my/)
+	
+- ENS.Tools
+
+	- [ipns://enstools.eth/](ipns://enstools.eth/)
+	
+	- [ipfs://bafybeied7zui2nb3hntaolc6k3gawsektsgsrpcuvqexxdwflj6tmxffcy/](ipfs://bafybeied7zui2nb3hntaolc6k3gawsektsgsrpcuvqexxdwflj6tmxffcy/)
+	
+	
 ## Book
 
 - IT Books
@@ -293,43 +314,17 @@ Awesome ipfs:// and ipns:// dweb
 
 	- [ipfs://bafybeibu6tn3boerd2clopkpq6kbiysbiza634tkraq27id6uewm6cdw44/](ipfs://bafybeibu6tn3boerd2clopkpq6kbiysbiza634tkraq27id6uewm6cdw44/)
 	
+- The Blue Pill
+
+	- [ipns://thebluepill.eth/](ipns://thebluepill.eth/)
+	
+	- [ipfs://bafybeigiitvokayvdyyrufjomhlzvd66qyir3jcstm7idatplcd4a5be7u/](ipfs://bafybeigiitvokayvdyyrufjomhlzvd66qyir3jcstm7idatplcd4a5be7u/)
+	
 ## Game
 
 - MirrorKnight
 
 	- [ipfs://bafybeigrorla6q3xgf53o47dbv2uv6ht6aee6l6vpi7gxoqpmhkvfxyncq/](ipfs://bafybeigrorla6q3xgf53o47dbv2uv6ht6aee6l6vpi7gxoqpmhkvfxyncq/)
-	
-## Action
-
-- Fight for the Future
-
-	- [ipns://k51qzi5uqu5dg94tbrevnv2ej2ijph4fglekxktg4paaw8jckvgvbbxjektzyf/](ipns://k51qzi5uqu5dg94tbrevnv2ej2ijph4fglekxktg4paaw8jckvgvbbxjektzyf/)
-	
-	- [ipfs://bafybeiczfallngzh6vc2q4spq4afqdd7opfoqezwygolrxii5sbyeta5ue/](ipfs://bafybeiczfallngzh6vc2q4spq4afqdd7opfoqezwygolrxii5sbyeta5ue/)
-	
-- Keep Lina Khan
-
-	- [ipns://k51qzi5uqu5dlc88dkuy8np0x5ev99h0be6aqqc1is7zx8t05o7z98y6gtntnv/](ipfs://bafybeicou5rv44dds5qtbrifpqxm7nfdvyavaoe5gf4y7zhmx7tpr2k6hi)
-	
-	- [ipfs://bafybeicou5rv44dds5qtbrifpqxm7nfdvyavaoe5gf4y7zhmx7tpr2k6hi/](ipfs://bafybeicou5rv44dds5qtbrifpqxm7nfdvyavaoe5gf4y7zhmx7tpr2k6hi/)
-	
-- STOP SURVEILLANCE COPAGANDA
-
-	- [ipns://k51qzi5uqu5dhq8ka7qkup1foho925zurwfkhrosjv31d7sbxhrnywxjt4ihqn/](ipns://k51qzi5uqu5dhq8ka7qkup1foho925zurwfkhrosjv31d7sbxhrnywxjt4ihqn/)
-	
-	- [ipfs://bafybeihau7bniny3dzvlji5r3mg4ehpfyas3ehje3xr6llooga6mpp6hf4/](ipfs://bafybeihau7bniny3dzvlji5r3mg4ehpfyas3ehje3xr6llooga6mpp6hf4/)
-	
-- STOP PHARMACIES SHARING YOUR DAT
-
-	- [ipns://k51qzi5uqu5dh8jrdnpydk9770jfdjb7g4scrzqvzwvx6cj5tnjvpsvxbegpku/](ipns://k51qzi5uqu5dh8jrdnpydk9770jfdjb7g4scrzqvzwvx6cj5tnjvpsvxbegpku/)
-	
-	- [ipfs://bafybeifipg5p4wkr4wszqcj3w2rhb5u3wlq76kfugkojhc2ml7ewsyql2i/](ipfs://bafybeifipg5p4wkr4wszqcj3w2rhb5u3wlq76kfugkojhc2ml7ewsyql2i/)
-	
-- Save The Archive
-
-	- [ipns://k51qzi5uqu5dhd5g52ka0vm0b0frewyust5jbk68q4k2s34hjpc7map11fbbdz/](ipns://k51qzi5uqu5dhd5g52ka0vm0b0frewyust5jbk68q4k2s34hjpc7map11fbbdz/)
-	
-	- [ipfs://bafybeignbjipmdyotbfz2oqz7te2b7on2kyupegk4l2novnijzjnsommca/](ipfs://bafybeignbjipmdyotbfz2oqz7te2b7on2kyupegk4l2novnijzjnsommca/)
 	
 ## Community
 
@@ -344,6 +339,44 @@ Awesome ipfs:// and ipns:// dweb
 	- [ipns://seedit.eth/](ipns://seedit.eth/)
 	
 	- [bipfs://afybeih22q3mjqjpcsxzbixbjdp5fejmfzmmsrneg7gfqqxlq4v637xo3a/](ipfs://bafybeih22q3mjqjpcsxzbixbjdp5fejmfzmmsrneg7gfqqxlq4v637xo3a/)
+	
+## Tools
+
+- AnyBT
+
+	- [ipns://anybt.eth/](ipns://anybt.eth/)
+	
+	- [ipfs://bafybeifc4qxbfptakdq67u5l45cezp4ikofpqj4tt2cawyynlwodpzghjq/](ipfs://bafybeifc4qxbfptakdq67u5l45cezp4ikofpqj4tt2cawyynlwodpzghjq/)
+	
+- Defluencer
+
+	- [ipns://defluencer.eth/](ipns://defluencer.eth/)
+	
+	- [ipfs://bafybeid4bnfhgapf6q7aqp4kpdwafkiab4fz5sghxafrekvbkfnythylpa/](ipfs://bafybeid4bnfhgapf6q7aqp4kpdwafkiab4fz5sghxafrekvbkfnythylpa/)
+	
+- Tokenlist
+
+	- [ipns://tokenlist.kleros.eth/](ipns://tokenlist.kleros.eth/)
+	
+	- [ipfs://bafybeibxufj3ja4bx3cc4nwcylb3qnsdcl754w4ndgy2ecn5grgzumopxu/](ipfs://bafybeibxufj3ja4bx3cc4nwcylb3qnsdcl754w4ndgy2ecn5grgzumopxu/)
+	
+- Just (un)wrap ether
+
+	- [ipns://justw.eth/](ipns://justw.eth/)
+	
+	- [ipfs://bafybeierjchshtzzc3dc4nz552bgphxmxcdue7qftvmhqddycqr64g4wym](ipfs://bafybeierjchshtzzc3dc4nz552bgphxmxcdue7qftvmhqddycqr64g4wym/)
+	
+- Walletbeat
+
+	- [ipns://walletbeat.eth/](ipns://walletbeat.eth/)
+	
+	- [ipfs://bafybeifpwie6btk6nyp56bmyswsc3rareuhwx2o4llcjb6dowfhn2k7umy/](ipfs://bafybeifpwie6btk6nyp56bmyswsc3rareuhwx2o4llcjb6dowfhn2k7umy/)
+	
+- Eternal Safe
+
+	- [ipns://eternalsafe.eth/](ipns://eternalsafe.eth/)
+	
+	- [ipfs://bafybeie35n6rokcysg6e7vfwhebxgrbrdmnnla4qjvqby7vn3yups3ldqa/](ipfs://bafybeie35n6rokcysg6e7vfwhebxgrbrdmnnla4qjvqby7vn3yups3ldqa/)
 	
 ## Miscellaneous
 
@@ -420,6 +453,50 @@ Awesome ipfs:// and ipns:// dweb
 	- [ipns://inkahacker.eth/](ipns://inkahacker.eth/)
 	
 	- [ipfs://bafybeidzludw25cnppvatp46yx6xc42hxqhw2vffhc7bj2wssvo65hhnuq/](ipfs://bafybeidzludw25cnppvatp46yx6xc42hxqhw2vffhc7bj2wssvo65hhnuq/)
+	
+- ipfs.eth 
+
+	- [ipns://ipfs.eth/](ipns://ipfs.eth/)
+	
+	- [ipfs://bafybeiddamod5xk4uipjz52xodu4z62ul5xk6lzo3qaiz32yc3t6vd7xqa/](ipfs://bafybeiddamod5xk4uipjz52xodu4z62ul5xk6lzo3qaiz32yc3t6vd7xqa/)
+	
+- Ethereum R1
+
+	- [ipns://ethereumr1.eth/](ipns://ethereumr1.eth/)
+	
+	- [ipfs://bafybeietmris6hnjhhuf774nfteeajnxdrcprd5ixv3zhzwqrpdgij3oh4/](ipfs://bafybeietmris6hnjhhuf774nfteeajnxdrcprd5ixv3zhzwqrpdgij3oh4/)
+	
+## Action
+
+- Fight for the Future
+
+	- [ipns://k51qzi5uqu5dg94tbrevnv2ej2ijph4fglekxktg4paaw8jckvgvbbxjektzyf/](ipns://k51qzi5uqu5dg94tbrevnv2ej2ijph4fglekxktg4paaw8jckvgvbbxjektzyf/)
+	
+	- [ipfs://bafybeiczfallngzh6vc2q4spq4afqdd7opfoqezwygolrxii5sbyeta5ue/](ipfs://bafybeiczfallngzh6vc2q4spq4afqdd7opfoqezwygolrxii5sbyeta5ue/)
+	
+- Keep Lina Khan
+
+	- [ipns://k51qzi5uqu5dlc88dkuy8np0x5ev99h0be6aqqc1is7zx8t05o7z98y6gtntnv/](ipfs://bafybeicou5rv44dds5qtbrifpqxm7nfdvyavaoe5gf4y7zhmx7tpr2k6hi)
+	
+	- [ipfs://bafybeicou5rv44dds5qtbrifpqxm7nfdvyavaoe5gf4y7zhmx7tpr2k6hi/](ipfs://bafybeicou5rv44dds5qtbrifpqxm7nfdvyavaoe5gf4y7zhmx7tpr2k6hi/)
+	
+- STOP SURVEILLANCE COPAGANDA
+
+	- [ipns://k51qzi5uqu5dhq8ka7qkup1foho925zurwfkhrosjv31d7sbxhrnywxjt4ihqn/](ipns://k51qzi5uqu5dhq8ka7qkup1foho925zurwfkhrosjv31d7sbxhrnywxjt4ihqn/)
+	
+	- [ipfs://bafybeihau7bniny3dzvlji5r3mg4ehpfyas3ehje3xr6llooga6mpp6hf4/](ipfs://bafybeihau7bniny3dzvlji5r3mg4ehpfyas3ehje3xr6llooga6mpp6hf4/)
+	
+- STOP PHARMACIES SHARING YOUR DAT
+
+	- [ipns://k51qzi5uqu5dh8jrdnpydk9770jfdjb7g4scrzqvzwvx6cj5tnjvpsvxbegpku/](ipns://k51qzi5uqu5dh8jrdnpydk9770jfdjb7g4scrzqvzwvx6cj5tnjvpsvxbegpku/)
+	
+	- [ipfs://bafybeifipg5p4wkr4wszqcj3w2rhb5u3wlq76kfugkojhc2ml7ewsyql2i/](ipfs://bafybeifipg5p4wkr4wszqcj3w2rhb5u3wlq76kfugkojhc2ml7ewsyql2i/)
+	
+- Save The Archive
+
+	- [ipns://k51qzi5uqu5dhd5g52ka0vm0b0frewyust5jbk68q4k2s34hjpc7map11fbbdz/](ipns://k51qzi5uqu5dhd5g52ka0vm0b0frewyust5jbk68q4k2s34hjpc7map11fbbdz/)
+	
+	- [ipfs://bafybeignbjipmdyotbfz2oqz7te2b7on2kyupegk4l2novnijzjnsommca/](ipfs://bafybeignbjipmdyotbfz2oqz7te2b7on2kyupegk4l2novnijzjnsommca/)
 	
 ## NDS
 
