@@ -77,11 +77,19 @@ Awesome ipfs:// and ipns:// dweb
 	
 - NDS - Nostr Domain System
 
+	- [ipns://npub1jcaprh2xqzvwyle6a8tfsulaxdjrcllw9j2zcv058fa3ml4z056su7rr8u.nostr/nds.html](ipns://npub1jcaprh2xqzvwyle6a8tfsulaxdjrcllw9j2zcv058fa3ml4z056su7rr8u.nostr/nds.html)
+
 	- [ipns://npub1ezxrxrulf983pxv0s2rg43hmnkq2f8u2jws335u8zhyqfd0x7llqu8c9he.nostr](ipns://npub1ezxrxrulf983pxv0s2rg43hmnkq2f8u2jws335u8zhyqfd0x7llqu8c9he.nostr)
 	
 	- [ipfs://bafybeiaatfd5mzzvde5hz5cpyz64l66qdorui756kpwxsvafujuqsuiae4/](ipfs://bafybeiaatfd5mzzvde5hz5cpyz64l66qdorui756kpwxsvafujuqsuiae4/)
 
-## Browsers
+## Browser
+
+- Dwebplorer
+
+	- [ipns://k51qzi5uqu5dkb78turl0utvg0590wwo7xmk2987qp0ap0iteyv3kmckfyblh6/](ipns://k51qzi5uqu5dkb78turl0utvg0590wwo7xmk2987qp0ap0iteyv3kmckfyblh6/)
+
+	- [ipfs://bafkreifi3i2qkmxm5uyrvtjvy3keklybhzp5kqzpbnyuhvajjqkw37g4cu/](ipfs://bafkreifi3i2qkmxm5uyrvtjvy3keklybhzp5kqzpbnyuhvajjqkw37g4cu/)
 
 - Agregore
 
@@ -100,6 +108,10 @@ Awesome ipfs:// and ipns:// dweb
 	- [ipfs://bafybeif55yzxtpw66m3mi2rffjsazl75sxejv4vxfwjvx7gi3swln3flvu/](ipfs://bafybeif55yzxtpw66m3mi2rffjsazl75sxejv4vxfwjvx7gi3swln3flvu/)
 	
 ## P2P
+
+- P2P
+
+	- [ipns://k51qzi5uqu5dlchmlkykehdo632tz4iikxof0gwxfmqaiaodevs7bpd3vyjar5/](ipns://k51qzi5uqu5dlchmlkykehdo632tz4iikxof0gwxfmqaiaodevs7bpd3vyjar5/)
 
 - Helia - IPFS implementation in JavaScript
 
@@ -505,3 +517,7 @@ Awesome ipfs:// and ipns:// dweb
 	- [ipns://npub1ezxrxrulf983pxv0s2rg43hmnkq2f8u2jws335u8zhyqfd0x7llqu8c9he.nostr](ipns://npub1ezxrxrulf983pxv0s2rg43hmnkq2f8u2jws335u8zhyqfd0x7llqu8c9he.nostr)
 	
 	- [ipfs://bafybeiaatfd5mzzvde5hz5cpyz64l66qdorui756kpwxsvafujuqsuiae4/](ipfs://bafybeiaatfd5mzzvde5hz5cpyz64l66qdorui756kpwxsvafujuqsuiae4/)
+	
+- Awesome dWeb
+
+	- [ipns://npub1jcaprh2xqzvwyle6a8tfsulaxdjrcllw9j2zcv058fa3ml4z056su7rr8u.nostr/](ipns://npub1jcaprh2xqzvwyle6a8tfsulaxdjrcllw9j2zcv058fa3ml4z056su7rr8u.nostr/)
