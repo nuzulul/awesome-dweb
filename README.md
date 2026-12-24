@@ -33,7 +33,7 @@ Awesome ipfs:// and ipns:// dweb
 
 ## Protocol
 
-- IPFS Docs
+- IPFS - InterPlanetary File System
 
 	- [ipns://docs.ipfs.tech/](ipns://docs.ipfs.tech/)
 	
@@ -75,6 +75,14 @@ Awesome ipfs:// and ipns:// dweb
 	
 	- [ipfs://bafybeigq57yutnhpvycfifxgrdziygcxvmwmzmlrm2dcpdmemidirzhnta/](ipfs://bafybeigq57yutnhpvycfifxgrdziygcxvmwmzmlrm2dcpdmemidirzhnta/)
 	
+- ENS - Ethereum Name Service
+
+	- [ipns://planetable.eth/B8A3D2D3-40AC-4248-B013-D51FFA608768/](ipns://planetable.eth/B8A3D2D3-40AC-4248-B013-D51FFA608768/)
+	
+	- [ipns://k51qzi5uqu5dgv8kzl1anc0m74n6t9ffdjnypdh846ct5wgpljc7rulynxa74a/B8A3D2D3-40AC-4248-B013-D51FFA608768/](ipns://k51qzi5uqu5dgv8kzl1anc0m74n6t9ffdjnypdh846ct5wgpljc7rulynxa74a/B8A3D2D3-40AC-4248-B013-D51FFA608768/)
+	
+	- [ipfs://bafybeiaq7c7dnu3f5w5vrt5hblowwa5jaefz7tk2e72awx5f3q7gwsjska/B8A3D2D3-40AC-4248-B013-D51FFA608768/](ipfs://bafybeiaq7c7dnu3f5w5vrt5hblowwa5jaefz7tk2e72awx5f3q7gwsjska/B8A3D2D3-40AC-4248-B013-D51FFA608768/)
+	
 - NDS - Nostr Domain System
 
 	- [ipns://npub1jcaprh2xqzvwyle6a8tfsulaxdjrcllw9j2zcv058fa3ml4z056su7rr8u.nostr/nds.html](ipns://npub1jcaprh2xqzvwyle6a8tfsulaxdjrcllw9j2zcv058fa3ml4z056su7rr8u.nostr/nds.html)
@@ -87,9 +95,13 @@ Awesome ipfs:// and ipns:// dweb
 
 - Dwebplorer
 
-	- [ipns://k51qzi5uqu5dkb78turl0utvg0590wwo7xmk2987qp0ap0iteyv3kmckfyblh6/](ipns://k51qzi5uqu5dkb78turl0utvg0590wwo7xmk2987qp0ap0iteyv3kmckfyblh6/)
-
 	- [ipfs://bafkreifi3i2qkmxm5uyrvtjvy3keklybhzp5kqzpbnyuhvajjqkw37g4cu/](ipfs://bafkreifi3i2qkmxm5uyrvtjvy3keklybhzp5kqzpbnyuhvajjqkw37g4cu/)
+	
+	- [ipns://k51qzi5uqu5dkb78turl0utvg0590wwo7xmk2987qp0ap0iteyv3kmckfyblh6/](ipns://k51qzi5uqu5dkb78turl0utvg0590wwo7xmk2987qp0ap0iteyv3kmckfyblh6/)
+	
+	- [ipns://k51qzi5uqu5dlchmlkykehdo632tz4iikxof0gwxfmqaiaodevs7bpd3vyjar5/2026/12/24/dwebplorer/](ipns://k51qzi5uqu5dlchmlkykehdo632tz4iikxof0gwxfmqaiaodevs7bpd3vyjar5/2026/12/24/dwebplorer/)
+	
+	- [ipns://npub1jcaprh2xqzvwyle6a8tfsulaxdjrcllw9j2zcv058fa3ml4z056su7rr8u.nostr/dwebplorer.html](ipns://npub1jcaprh2xqzvwyle6a8tfsulaxdjrcllw9j2zcv058fa3ml4z056su7rr8u.nostr/dwebplorer.html)
 
 - Agregore
 
@@ -314,7 +326,18 @@ Awesome ipfs:// and ipns:// dweb
 	- [ipns://enstools.eth/](ipns://enstools.eth/)
 	
 	- [ipfs://bafybeied7zui2nb3hntaolc6k3gawsektsgsrpcuvqexxdwflj6tmxffcy/](ipfs://bafybeied7zui2nb3hntaolc6k3gawsektsgsrpcuvqexxdwflj6tmxffcy/)
+
+- PAYFLICK.ETH - Register PAYFLICK.ETH subdomain
+
+	- [ipns://payflick.eth/](ipns://payflick.eth/)
 	
+	- [ipfs://bafybeiapsqalwbb5gx6fxz6lz2ttb3nrf6hp33qjixvralu2qzhaktraia/](ipfs://bafybeiapsqalwbb5gx6fxz6lz2ttb3nrf6hp33qjixvralu2qzhaktraia/)
+	
+- BUYHERE.ETH - Register BUYHERE.ETH subdomain
+
+	- [ipns://buyhere.eth/](ipns://buyhere.eth/)
+	
+	- [ipfs://bafybeihlifympbm6xv34mbwkuzec4k5afgvwv6net5qv3xf5wihr2qy4xa/](ipfs://bafybeihlifympbm6xv34mbwkuzec4k5afgvwv6net5qv3xf5wihr2qy4xa/)
 	
 ## Book
 
